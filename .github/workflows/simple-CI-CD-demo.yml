@@ -4,9 +4,10 @@ on:
   push:
     branches:
       - main
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-        - name: "Welcome"
-            run: echo "Welcome to the Simple CI/CD Demo!"
+      - name: "Welcome"
+        run: echo "Welcome to the Simple CI/CD Demo!"
